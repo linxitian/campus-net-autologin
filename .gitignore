@@ -1,0 +1,7 @@
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+config.json
+*.local.json
